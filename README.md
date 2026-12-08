@@ -7,3 +7,5 @@
 - وضع تدريب بتصحيح فوري، ووضع اختبار محاكي (15 اختياري + 3 مقالي)
 
 ملخصات أبو عماد · https://t.me/molaksat_aboemad
+
+**اختبار الفاينل (الكتاب كاملاً):** في المجلد `final/`، ورابطه بعد تفعيل GitHub Pages: `https://abdulazizemad2-ctrl.github.io/fiqah.history/final/`
